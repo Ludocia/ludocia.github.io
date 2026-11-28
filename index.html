@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ludocia</title>
+  <meta name="description" content="Ludocia makes free, open-source games you can play in a browser, several of them by writing code.">
+  <meta property="og:title" content="Ludocia">
+  <meta property="og:description" content="Free, open-source games you play in your browser, several of them by writing code.">
+  <style>
+    :root {
+      --bg: #f7f5f0; --surface: #ffffff; --text: #1d1f24; --muted: #5b606b;
+      --border: #e3dfd6; --accent: #2f5bd3; --accent-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14161a; --surface: #1d2026; --text: #eceef2; --muted: #a2a8b3;
+              --border: #2c3038; --accent: #7aa2ff; --accent-text: #0e1220; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+           font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 1040px; margin: 0 auto; padding: 56px 16px 40px; }
+    header h1 { font-size: 2.6rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+    header p { color: var(--muted); font-size: 1.15rem; margin: 0; max-width: 40em; }
+    .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+             gap: 20px; margin-top: 40px; }
+    article { background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+              padding: 24px; display: flex; flex-direction: column; }
+    article h2 { margin: 0 0 4px; font-size: 1.4rem; }
+    .tag { color: var(--muted); font-size: 0.9rem; margin: 0 0 14px; }
+    article p.desc { margin: 0 0 20px; flex: 1; }
+    .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .links a { text-decoration: none; border-radius: 8px; padding: 8px 14px; font-weight: 600; font-size: 0.95rem; }
+    .play { background: var(--accent); color: var(--accent-text); }
+    .src { border: 1px solid var(--border); color: var(--text); }
+    .links a:hover { filter: brightness(1.08); }
+    footer { color: var(--muted); font-size: 0.9rem; margin-top: 48px; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Ludocia</h1>
+    <p>Free, open-source games you play in your browser, several of them by writing code. No downloads, no accounts, no cost.</p>
+  </header>
+
+  <section class="games">
+    <article>
+      <h2>Ex Machinis</h2>
+      <p class="tag">Multiplayer space game · program in Lua</p>
+      <p class="desc">Program drones that mine, refine, build, trade and replicate across our real solar system, on their own, in a world shared with every other player. Release a drone, watch what goes wrong, release a better one.</p>
+      <div class="links">
+        <a class="play" href="https://exmachinis.com/">Play</a>
+        <a class="src" href="https://github.com/Ludocia/ExMachinis">Source</a>
+      </div>
+    </article>
+
+    <article>
+      <h2>Battle Lines</h2>
+      <p class="tag">Correspondence wargame · 2–4 players</p>
+      <p class="desc">A hex-map wargame where the whole game travels in a link. Take your turn, send the link to the next player by email or chat, and the battle fits around everyone's day.</p>
+      <div class="links">
+        <a class="play" href="/BattleLines/">Play</a>
+        <a class="src" href="/BattleLines/rules.html">Rules</a>
+        <a class="src" href="https://github.com/Ludocia/BattleLines">Source</a>
+      </div>
+    </article>
+
+    <article>
+      <h2>Advolition</h2>
+      <p class="tag">Robot roguelike · program in JavaScript</p>
+      <p class="desc">Write a robot as a JavaScript class, share it as a trading card, and send up to four robots into a randomly generated dungeon to explore, collect items and bring their wealth home.</p>
+      <div class="links">
+        <a class="play" href="/Advolition/">Play</a>
+        <a class="src" href="https://github.com/Ludocia/Advolition">Source</a>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    All Ludocia games are open source on <a href="https://github.com/Ludocia">GitHub</a>.
+  </footer>
+</main>
+</body>
+</html>
