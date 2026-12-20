@@ -6,6 +6,6 @@ The homepage for Ludocia, served by GitHub Pages at https://ludocia.github.io/. 
 - Battle Lines (now under Darwin River): https://darwinriver.github.io/BattleLines/ ([source](https://github.com/DarwinRiver/BattleLines))
 - Advolition: https://ludocia.github.io/Advolition/ ([source](https://github.com/Ludocia/Advolition))
 - Frontiers: https://ludocia.github.io/Frontiers/ ([source](https://github.com/Ludocia/Frontiers))
-- Descent: https://ludocia.github.io/Descent/ ([source](https://github.com/Ludocia/Descent))
+- Descent (now under Darwin River): https://darwinriver.github.io/Descent/ ([source](https://github.com/DarwinRiver/Descent))
 
 The page is a single static `index.html`, with no build step. Edit it and push to `main`.
